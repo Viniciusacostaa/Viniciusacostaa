@@ -1,44 +1,30 @@
-<!-- TÍTULO COM EFEITO DE DIGITAÇÃO (SVG) -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=VT323&size=48&duration=2500&pause=700&color=4B0082&center=true&vCenter=true&width=900&height=80&lines=Bem-vindo+ao+meu+GitHub!;Prazer,+Vinicius+Costa;"
-    alt="Typing SVG"
-  />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Vinicius Costa, desenvolvedor full stack"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/stats-light.svg" width="49%" alt="Estatísticas do GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/langs-dark.svg"><img src="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/langs-light.svg" width="49%" alt="Linguagens mais usadas"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sobre-dark.svg"><img src="assets/sobre-light.svg" width="100%" alt="Sobre mim em C#"></picture></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-tech-dark.svg"><img src="assets/t-tech-light.svg" width="100%" alt="Tecnologias"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tecnologias que uso e estudo"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-projetos-dark.svg"><img src="assets/t-projetos-light.svg" width="100%" alt="Projetos"></picture>
+
+| Projeto | O que é | Tecnologias |
+| :-- | :-- | :-- |
+| **[NaVia](https://github.com/Viniciusacostaa/NaVia)** | Sistema de locação de veículos, com catálogo, reservas e painel administrativo | ASP.NET Core · EF Core · React · Tailwind |
+| **[ApexSpecs](https://github.com/Viniciusacostaa/ApexSpecs)** | Fichas técnicas visuais de carros de alta performance | Next.js · React · TypeScript |
+| **[CriptografiaSenha](https://github.com/Viniciusacostaa/CriptografiaSenha)** | Estudo de conceitos de criptografia com RSA | C# · .NET 9 |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-contrib-dark.svg"><img src="assets/t-contrib-light.svg" width="100%" alt="Contribuições"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Viniciusacostaa/Viniciusacostaa/output/snake-light.svg" width="100%" alt="Gráfico de contribuições animado"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-contato-dark.svg"><img src="assets/t-contato-light.svg" width="100%" alt="Contato"></picture>
+
+<!-- TROQUE SEU-USUARIO e SEU-EMAIL antes de publicar -->
+<p>
+  <a href="https://www.linkedin.com/in/viniciussacostaa/"><img src="https://img.shields.io/badge/LinkedIn-3b2a66?style=flat-square" height="28" alt="LinkedIn"></a>
+  <a href="mailto:viniciussacostaa@gmail.com"><img src="https://img.shields.io/badge/E--mail-3b2a66?style=flat-square&logo=maildotru&logoColor=white" height="28" alt="E-mail"></a>
+  <a href="https://github.com/Viniciusacostaa?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-3b2a66?style=flat-square&logo=github&logoColor=white" height="28" alt="Repositórios"></a>
 </p>
-
-<!-- LINHA FINA -->
-<hr style="border: none; border-top: 1px solid #4B0082; margin-top: 30px; margin-bottom: 10px;">
-
-<!-- SUBTÍTULO COM ANIMAÇÃO SUAVE -->
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?size=22&duration=2000&pause=100000&color=4B0082&vCenter=true&repeat=false&cursor=false&width=420&height=30&lines=O+que+estou+aprendendo:" />
-</p>
-
-<div><br>
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"/>
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg"/>
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-<img width="40" width="40" hspace="7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-</div>
-
-<!-- LINHA FINA -->
-<hr style="border: none; border-top: 1px solid #4B0082; margin-top: 30px; margin-bottom: 10px;">
-
-
-
-<!-- CARD DE ESTATÍSTICAS PERSONALIZADO -->
-<div align="center">
-
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Viniciusacostaa&theme=dracula" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Viniciusacostaa&theme=dracula" />
-
-  <br><br>
